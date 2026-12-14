@@ -1542,6 +1542,7 @@ input, select, textarea {
 						.row.gtr-200.gtr-uniform > * {
 							padding-top: 3rem;
 						}
+								.projects {width: 50%!important;}
 
 		}
 
@@ -1787,7 +1788,7 @@ input, select, textarea {
 						.row.gtr-200.gtr-uniform > * {
 							padding-top: 3rem;
 						}
-
+				
 		}
 
 		@media screen and (max-width: 360px) {
@@ -3779,7 +3780,7 @@ input, select, textarea {
 		}
 
 		#main > .post {
-			padding: 8rem 8rem 6rem 8rem ;
+			padding: 5rem 2rem ;
 		}
 
 			#main > .post header.major > .date {
@@ -4691,8 +4692,8 @@ input, select, textarea {
 
 
 
-	.project-container {display: flex; flex-wrap: wrap; justify-content: center; gap: 50px; padding-top: 2rem;}
-	.projects {justify-content: center; display: flex; flex-direction: column; align-items: center; width: 45%; padding-inline: 10px;}
+	.project-container {display: flex; flex-wrap: wrap; justify-content: center; padding-top: 2rem;}
+	.projects {justify-content: center; display: flex; flex-direction: column; align-items: center; width: 30%; padding: 20px;}
 	.projects img{width: 100%; transition: all 300ms; cursor: pointer;}
 	.projects a, .info a {border:0!important;}
 	.projects p {opacity: 0.9; font-style: italic;}
